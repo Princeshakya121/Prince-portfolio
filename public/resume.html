@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Shakya - Resume</title>
+    <style>
+        :root {
+            --primary: #00d4ff;
+            --secondary: #7c3aed;
+            --text: #f3f4f6;
+            --text-muted: #9ca3af;
+            --bg: #030712;
+            --card-bg: #111827;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+        @media (prefers-color-scheme: light) {
+            :root {
+                --text: #1f2937;
+                --text-muted: #6b7280;
+                --bg: #ffffff;
+                --card-bg: #f9fafb;
+                --border: #e5e7eb;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.2s;
+        }
+        .back-link:hover { opacity: 0.8; }
+        .resume-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+        }
+        header {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        h1 { margin: 0; font-size: 2.8rem; letter-spacing: -0.02em; color: var(--text); }
+        .contact-info { margin-top: 15px; color: var(--text-muted); font-size: 0.95rem; }
+        section { margin-bottom: 40px; }
+        h2 { 
+            font-size: 1.3rem; 
+            text-transform: uppercase; 
+            letter-spacing: 0.15em; 
+            color: var(--primary);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+        .job, .edu { margin-bottom: 25px; }
+        .title-row { display: flex; justify-content: space-between; font-weight: 700; color: var(--text); font-size: 1.1rem; }
+        .subtitle-row { display: flex; justify-content: space-between; color: var(--text-muted); font-size: 0.95rem; margin-bottom: 10px; }
+        ul { padding-left: 20px; margin-top: 8px; }
+        li { margin-bottom: 8px; color: var(--text-muted); }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .skill-cat { font-weight: 600; margin-bottom: 5px; color: var(--text); }
+        .skill-list { color: var(--text-muted); font-size: 0.95rem; }
+        
+        @media print {
+            body { padding: 0; background: white; color: black; }
+            .resume-container { border: none; box-shadow: none; width: 100%; max-width: none; background: white; padding: 0; }
+            .back-link { display: none; }
+            h1, h2, .title-row { color: black !important; }
+            .contact-info, .subtitle-row, li, .skill-list { color: #333 !important; }
+            :root { --primary: #000; --secondary: #000; }
+        }
+        @media (max-width: 600px) {
+            .resume-container { padding: 25px; }
+            h1 { font-size: 2rem; }
+            .title-row, .subtitle-row { flex-direction: column; gap: 2px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <a href="/" class="back-link">← Back to Portfolio</a>
+        <header>
+            <h1>PRINCE SHAKYA</h1>
+            <div class="contact-info">
+                Lucknow, Uttar Pradesh, India | 9258349287 | shakyaprince783@gmail.com
+                <br>
+                linkedin.com/in/princeshakya783/ | github.com/prince-shakya
+            </div>
+        </header>
+
+        <section>
+            <h2>Professional Summary</h2>
+            <p>Dedicated AI & Machine Learning Engineer with a strong foundation in Python, data science, and applied ML. Experienced in designing and building intelligent systems that solve real-world challenges—from healthcare diagnostics to multilingual communication tools. Motivated by the transformative potential of AI to innovate at the intersection of technology and human impact.</p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="edu">
+                <div class="title-row">
+                    <span>Bachelor of Technology (B.Tech) in CSE (AI & ML)</span>
+                    <span>2022 - 2026</span>
+                </div>
+                <div class="subtitle-row">
+                    <span>Khwaja Moinuddin Chishti Language University</span>
+                    <span>CGPA: 7.47</span>
+                </div>
+            </div>
+            <div class="edu">
+                <div class="title-row">
+                    <span>Higher Secondary (XII)</span>
+                    <span>2021</span>
+                </div>
+                <div class="subtitle-row">
+                    <span>S.R. Inter College, CBSE Board</span>
+                    <span>Percentage: 81.6%</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div>
+                    <div class="skill-cat">Programming:</div>
+                    <div>Python, C++, JavaScript, HTML/CSS, MySQL</div>
+                </div>
+                <div>
+                    <div class="skill-cat">AI/ML:</div>
+                    <div>TensorFlow, Scikit-learn, OpenCV, NLP, Deep Learning</div>
+                </div>
+                <div>
+                    <div class="skill-cat">Tools & Tech:</div>
+                    <div>Git, Linux, VS Code, Google Cloud, Arduino</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Key Projects</h2>
+            <div class="job">
+                <div class="title-row">
+                    <span>Heart Disease Prediction System</span>
+                </div>
+                <ul>
+                    <li>Developed an end-to-end ML application using Python and Scikit-learn.</li>
+                    <li>Achieved high accuracy in diagnosing cardiac conditions based on medical datasets.</li>
+                    <li>Integrated a user-friendly interface for real-time risk assessment.</li>
+                </ul>
+            </div>
+            <div class="job">
+                <div class="title-row">
+                    <span>Smart Travel Translator</span>
+                </div>
+                <ul>
+                    <li>Built a real-time translation tool using NLP techniques.</li>
+                    <li>Supports multiple languages for seamless cross-border communication.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Certifications</h2>
+            <ul>
+                <li><strong>Machine Learning with Python</strong> - Coursera / IBM</li>
+                <li><strong>Introduction to Cyber Security</strong> - Google / Coursera</li>
+                <li><strong>Full Stack Development</strong> - Internship Training</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>

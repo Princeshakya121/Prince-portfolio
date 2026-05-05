@@ -1,0 +1,113 @@
+.experience {
+  position: relative;
+  z-index: 1;
+}
+
+.experience__timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.experience__item {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+/* Connector (icon + line) */
+.experience__connector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 0;
+}
+
+.experience__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  border: 1.5px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 1;
+  transition: all 0.2s ease;
+}
+
+.experience__item:hover .experience__icon {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px currentColor;
+}
+
+.experience__line {
+  width: 2px;
+  flex: 1;
+  min-height: 40px;
+  opacity: 0.3;
+  margin: 8px 0;
+}
+
+/* Card */
+.experience__card {
+  flex: 1;
+  padding: 24px 28px;
+  border-radius: var(--radius-md);
+  margin-bottom: 32px;
+}
+
+.experience__card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.experience__year {
+  font-family: var(--font-heading);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.experience__type {
+  padding: 3px 12px;
+  border-radius: 100px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  border: 1px solid;
+}
+
+.experience__title {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.experience__org {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.experience__desc {
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 600px) {
+  .experience__item { gap: 16px; }
+  .experience__icon { width: 42px; height: 42px; border-radius: 12px; }
+  .experience__card { padding: 18px 20px; }
+}
